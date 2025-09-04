@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Default access control on x_58872_needit_my_custom_table</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_58872_needit_my_custom_table</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 07:23:30</sys_created_on>
+        <sys_id>b675abb447776a103dbb35ca116d43cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit_my_custom_table</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_security_acl_b675abb447776a103dbb35ca116d43cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 07:23:30</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</application>
+        <file_path/>
+        <instance_id>ffde7357fb6866101feef633beefdc4c</instance_id>
+        <instance_name>dev313419</instance_name>
+        <name>sys_security_acl_b675abb447776a103dbb35ca116d43cc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on x_58872_needit_my_custom_table</description><local_or_existing>Local</local_or_existing><name>x_58872_needit_my_custom_table</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 07:23:30</sys_created_on><sys_id>b675abb447776a103dbb35ca116d43cc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_58872_needit_my_custom_table</sys_name><sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package><sys_policy/><sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope><sys_update_name>sys_security_acl_b675abb447776a103dbb35ca116d43cc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 07:23:30</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-1960479396</payload_hash>
+        <record_name>x_58872_needit_my_custom_table</record_name>
+        <reverted_from/>
+        <source>c19edf7447376a103dbb35ca116d4392</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 07:23:30</sys_created_on>
+        <sys_id>7675abb447776a103dbb35ca116d43cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1990e75933b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 07:23:30</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>7a75abb4c9776a10cffa3128f63958ce</update_guid>
+        <update_guid_history>7a75abb4c9776a10cffa3128f63958ce:-1960479396</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 08:15:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>598795eb2a4a4bd69d6b9798984f66a1</sys_id>
+        <sys_metadata>b675abb447776a103dbb35ca116d43cc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit_my_custom_table</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_parent display_value="">ba75abb447776a103dbb35ca116d43e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_scope_delete display_value="">94872a8897db403e8ee69a431de2fca4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_b675abb447776a103dbb35ca116d43cc</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_b675abb447776a103dbb35ca116d43cc">7675abb447776a103dbb35ca116d43cf</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 08:15:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
